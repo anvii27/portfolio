@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@theme{--color-navy:#08182D;--color-card:#112744;--color-mint:#55F5D5;--color-lav:#D9DCF7;--color-mute:#98A4C4}
+:root{color-scheme:dark}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--color-navy);color:var(--color-mute);font-family:'Varela Round',system-ui,sans-serif;line-height:1.7}
+h1,h2,h3,summary{color:var(--color-lav)}a{color:var(--color-mint)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{overflow-wrap:anywhere}
+@media(max-width:700px){html{scroll-padding-top:130px}section section,main section{padding-block:3.5rem}}
